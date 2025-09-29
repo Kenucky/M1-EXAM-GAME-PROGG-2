@@ -1,0 +1,79 @@
+{
+  "player_build_data": [
+    {
+      "type": "playerBuildTimingData",
+      "msg": {
+        "build_event_id": "7e067b59a6abc0c4199c8d4fb7ec57c4",
+        "build_player": 17781,
+        "preprocess_player": 82,
+        "produce_player_script_assemblies": 8547,
+        "build_scripts_dlls": 1303,
+        "writing_asset_files": 1192,
+        "postprocess_built_player": 1513,
+        "node_summary_table": [
+          {
+            "name": "Csc",
+            "duration": 136
+          },
+          {
+            "name": "Csc",
+            "duration": 136
+          },
+          {
+            "name": "Csc",
+            "duration": 752
+          },
+          {
+            "name": "Csc",
+            "duration": 582
+          },
+          {
+            "name": "Csc",
+            "duration": 997
+          },
+          {
+            "name": "Csc",
+            "duration": 498
+          },
+          {
+            "name": "Csc",
+            "duration": 359
+          },
+          {
+            "name": "Csc",
+            "duration": 1100
+          },
+          {
+            "name": "Csc",
+            "duration": 860
+          },
+          {
+            "name": "Csc",
+            "duration": 666
+          },
+          {
+            "name": "Csc",
+            "duration": 183
+          },
+          {
+            "name": "Csc",
+            "duration": 153
+          },
+          {
+            "name": "Csc",
+            "duration": 867
+          },
+          {
+            "name": "Csc",
+            "duration": 159
+          },
+          {
+            "name": "Csc",
+            "duration": 136
+          }
+        ]
+      },
+      "version": 1
+    }
+  ]
+}
